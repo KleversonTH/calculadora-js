@@ -1,0 +1,87 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #1a1a2e;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  font-family: Arial, sans-serif;
+}
+
+.calculadora {
+  background-color: #16213e;
+  border-radius: 16px;
+  padding: 24px;
+  width: 320px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.4);
+}
+
+.display {
+  background-color: #0f3460;
+  border-radius: 10px;
+  padding: 16px;
+  text-align: right;
+  margin-bottom: 16px;
+}
+
+#expressao {
+  display: block;
+  color: #a0a0b0;
+  font-size: 14px;
+  min-height: 20px;
+}
+
+#resultado {
+  display: block;
+  color: #ffffff;
+  font-size: 36px;
+  font-weight: bold;
+}
+
+.botoes {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+}
+
+.btn {
+  padding: 18px;
+  border: none;
+  border-radius: 10px;
+  font-size: 18px;
+  cursor: pointer;
+  transition: opacity 0.1s;
+}
+
+.btn:active {
+  opacity: 0.7;
+}
+
+.numero {
+  background-color: #1a1a2e;
+  color: #ffffff;
+}
+
+.operador {
+  background-color: #0f3460;
+  color: #e94560;
+}
+
+.limpar {
+  background-color: #e94560;
+  color: #ffffff;
+}
+
+.igual {
+  background-color: #e94560;
+  color: #ffffff;
+}
+
+.zero {
+  grid-column: span 2;
+}
